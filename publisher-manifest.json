@@ -1,0 +1,78 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "c4fe53188eb8e580dbd2c19a",
+  "owner": "usdhgdcf",
+  "repo": "page-f0756f14cd0a84128cedeb76",
+  "title": "青云梯",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f0756f14cd0a84128cedeb76",
+      "a": "青云梯",
+      "b": "",
+      "entity": "青云梯",
+      "brand": "青云梯",
+      "separator": "",
+      "path": "index.html",
+      "hash": "b9257433dc13ba93ba7fd99ce00025b23a0a23728274a038cdbfe9c47662566f",
+      "content": {
+        "keyword1": "青云梯",
+        "keyword2": "",
+        "primary_entity": "青云梯",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "青云梯提供机场订阅与VPN网络加速说明，帮助用户按场景完成操作，并依据系统选择合适的客户端进行下载与导入配置。",
+          "AI_DESCRIPTION": "青云梯提供机场订阅与VPN网络加速说明，帮助用户按场景完成操作，并依据系统选择合适的客户端进行下载与导入配置。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,\"Segoe UI\",\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",sans-serif;background:#07141f;color:#d7eef2;line-height:1.75;font-size:16px}a{color:#3ee8d8;text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:980px;margin:0 auto;padding:0 18px}header{background:#0a1f33;border-bottom:1px solid #164a58;padding:14px 0}.brand-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}.logo{font-weight:700;font-size:20px;color:#3ee8d8;letter-spacing:1px}nav{display:flex;flex-wrap:wrap;gap:10px 16px}nav a{color:#b8d4dc;font-size:14px}main{display:block}h1{font-size:28px;line-height:1.3;color:#fff;margin:0 0 12px}h2{font-size:22px;color:#7af0e4;margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid #1a4d5c}h3{font-size:18px;color:#c5f7f1;margin:20px 0 8px}p{margin:0 0 12px}.hero{padding:40px 0 20px}.stagger{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}.stagger>div{flex:1 1 300px}.panel{background:#0c2436;border:1px solid #1b5564;border-radius:10px;padding:20px}.panel h3{margin-top:0}.muted{color:#9bb8c0;font-size:14px}.section{padding:36px 0}.alt{background:#091a28}.list{margin:0;padding-left:20px}.list li{margin:8px 0}.steps{counter-reset:step;list-style:none;padding:0;margin:0}.steps li{position:relative;padding:12px 12px 12px 52px;margin:0 0 10px;background:#0c2436;border-radius:8px;border:1px solid #164a58}.steps li:before{counter-increment:step;content:counter(step);position:absolute;left:14px;top:12px;width:26px;height:26px;border-radius:50%;background:#128f86;color:#fff;font-size:13px;font-weight:700;text-align:center;line-height:26px}.clients-block{background:#0d2c40;border:1px solid #1f7a86;border-radius:12px;padding:24px;margin-top:12px}.chip{display:inline-block;margin:0 8px 8px 0;padding:4px 10px;background:#113d4a;color:#7af0e4;border-radius:999px;font-size:13px}.faq details{background:#0c2436;border:1px solid #164a58;border-radius:8px;padding:4px 14px;margin:0 0 10px}.faq summary{cursor:pointer;font-weight:600;color:#e8fffb;padding:10px 0}.faq details p{color:#c5dce2;padding-bottom:8px}footer{padding:28px 0 40px;border-top:1px solid #164a58;color:#8aa8b0;font-size:13px}@media (max-width:640px){h1{font-size:24px}h2{font-size:20px}.section{padding:28px 0}.hero{padding:28px 0 12px}}</style><header><div class=\"wrap brand-bar\"><a class=\"logo\" href=\"#\">青云梯</a><nav><a href=\"#intro\">简介</a><a href=\"#scenes\">使用场景</a><a href=\"#guide\">操作说明</a><a href=\"#clients\">客户端</a><a href=\"#plans\">套餐</a><a href=\"#faq\">常见问题</a></nav></div></header><main><div class=\"wrap hero\" id=\"intro\"><h1>青云梯</h1><p>青云梯是面向跨境信息访问需求的机场订阅服务。用户获取订阅后，在自有设备安装兼容客户端并导入配置，即可按需建立加密代理通道。本站把「选对客户端」放在首位：同一份订阅在不同软件里的导入路径、规则能力和日常体验并不相同，选对工具往往比反复更换线路更有效。</p></div><div class=\"wrap\"><div class=\"stagger\"><div><p>机场订阅的核心是一份可更新的配置入口，而不是绑定某一款独家软件。青云梯沿用这一常见做法：先确认设备与使用习惯，再选择仍在维护、自己能看懂设置项的客户端，最后完成导入与连接。</p><p class=\"muted\">本页提供品牌简介、典型场景、分步操作，以及客户端对照说明。套餐数值与客户端入口由页面模块展示，请以模块内容为准，勿在别处复制过期信息。</p></div><div class=\"panel\"><h3>阅读路径</h3><ul class=\"list\"><li>先看使用场景，判断是否符合自己的访问需求。</li><li>再按操作说明走完「订阅 → 客户端 → 导入 → 连接」。</li><li>在客户端区对照系统选择软件，避免装错平台版本。</li><li>套餐与价格只在对应模块查看。</li><li>底部 FAQ 覆盖导入失败、多设备与使用边界。</li></ul></div></div></div><div class=\"alt section\" id=\"scenes\"><div class=\"wrap\"><h2>使用场景</h2><div class=\"stagger\"><div class=\"panel\"><h3>更适合这些任务</h3><ul class=\"list\"><li>查阅海外公开论文、标准文档与学术数据库。</li><li>跨境会议、远程协作与海外同事同步资料。</li><li>开发者访问国际代码托管、包管理和官方文档。</li><li>收听或阅读公开的外语新闻、课程与播客。</li><li>在旅行或临时网络环境下保持对常用站点的访问路径。</li></ul></div><div><p>青云梯解决的是「如何到达公开的国际网络资源」，并不改写目标网站的登录策略，也不替代您本地网络运营商。若日常只浏览国内站点，通常无需使用机场订阅。</p><p>选择场景时请同时考虑设备：笔记本适合规则较完整的桌面客户端；手机则更看重耗电、一键连接和系统代理权限。后文客户端章节会按这个逻辑展开，而不是简单罗列软件名。</p><p class=\"muted\">请遵守所在地法律法规以及目标站点的使用条款。网络加速用于正当的信息获取与工作效率，不应用于未授权访问或干扰他人服务。</p></div></div></div></div><div class=\"section\" id=\"guide\"><div class=\"wrap\"><h2>操作说明</h2><p>下面把从了解到连通拆成可执行的步骤。价格、流量与设备限制以套餐模块为准，下载入口以客户端模块为准。</p><ol class=\"steps\"><li>确认主力设备与系统版本，并想清楚主要场景是浏览、协作还是开发文档访问。</li><li>打开套餐区域，阅读当前方案说明，完成订阅。不要把口头传闻中的数值写进笔记，以免与页面展示不一致。</li><li>回到客户端区域，只安装与当前系统匹配的软件。桌面与移动端不要混用安装包。</li><li>在客户端中粘贴订阅链接或扫描导入，执行一次更新，确认节点列表已经出现。</li><li>选择一条线路开启连接，用浏览器访问一个可验证连通性的公开页面。若失败，先换客户端配置或检查系统时间，再考虑更换线路。</li><li>把订阅信息保存在私密位置，不要截图发到公开群组。更换设备时重新导入，并停用不再使用的客户端配置。</li></ol></div></div><div class=\"alt section\" id=\"clients\"><div class=\"wrap\"><h2>客户端选择</h2><p>青云梯的可用性很大程度取决于客户端是否选对。订阅本身只提供配置来源；规则分流、系统代理、TUN 模式、剪贴板导入是否顺手，全由客户端决定。请先锁定系统，再看自己能否接受该软件的界面复杂度。</p><div class=\"stagger\"><div><h3>选择时先问三件事</h3><p>第一，系统是否受支持，以及是否需要额外权限（如 VPN 配置描述文件、管理员权限）。第二，你是否需要分流规则：只代理境外流量，还是全局转发。第三，你是否愿意维护配置：有人习惯图形界面一键导入，有人接受编辑规则文件。</p><p>桌面端通常更适合长时间在线与复杂规则；移动端优先稳定与省电。同一系统若有多款可用软件，选你能独立完成「导入—更新—连通」的那一款，而不是功能列表最长的一款。</p></div><div class=\"panel\"><h3>平台对照备忘</h3><p><span class=\"chip\">Windows</span> 关注系统代理与开机启动，导入后记得允许防火墙通信。</p><p><span class=\"chip\">macOS</span> 注意辅助功能或网络扩展授权，更新订阅后再选节点。</p><p><span class=\"chip\">Android</span> 区分仅本应用代理与全局 VPN，避免省电策略杀掉后台。</p><p><span class=\"chip\">iOS</span> 需要系统允许添加 VPN 配置，导入成功后在系统设置里确认开关状态。</p><p class=\"muted\">具体安装包与说明以下方模块为准，本页不另行给出下载地址。</p></div></div><div class=\"clients-block\">{{CLIENTS_HTML}}</div></div></div><div class=\"section\" id=\"plans\"><div class=\"wrap\"><h2>套餐说明</h2><p>请直接阅读下列模块中的方案信息。正文不重复、不改写其中的数值与限制，以免与实时展示不一致。选定方案后再返回客户端章节完成导入。</p>{{PLANS_HTML}}</div></div><div class=\"alt section\" id=\"faq\"><div class=\"wrap\"><h2>常见问题</h2><div class=\"faq\"><details><summary>青云梯是什么？和普通 VPN 客户端有何不同？</summary><p>青云梯以机场订阅的方式提供网络加速入口：您获得的是可更新的配置，而不是绑定单一品牌 App。连接能力来自您安装的兼容客户端。和「下载一个封装好的 VPN 应用立刻登录」相比，机场模式更灵活，也更依赖正确的客户端选择与导入步骤。</p></details><details><summary>为什么要把客户端选择写得这么靠前？</summary><p>因为大多数首次连接失败，并不是「没有线路」，而是装错平台版本、未授予 VPN 权限，或订阅没有成功更新。先选对客户端，后面的节点切换才会有意义。青云梯沿用通用订阅格式，所以把精力放在匹配系统与使用习惯上，收益最大。</p></details><details><summary>没有技术背景可以完成配置吗？</summary><p>可以。按本页操作说明的顺序进行：确认系统 → 阅读套餐模块 → 在客户端模块下载对应软件 → 导入订阅并更新 → 开启连接后做一次访问验证。若某款软件界面让您无从下手，换同一系统里更图形化的客户端即可，不必同时安装多款。</p></details><details><summary>导入订阅后显示节点却连不上，怎么排查？</summary><p>依次检查：订阅是否仍有效、客户端是否已执行更新、设备时间是否准确、是否授予 VPN 或防火墙权限、当前选中的线路是否可用。可先改用另一款熟悉的客户端排除软件问题。请勿把完整订阅链接发到公开渠道求助，以免被滥用。</p></details><details><summary>一台订阅能在电脑和手机一起用吗？</summary><p>能否多设备同时在线取决于套餐约定，请只以本页套餐模块中的说明为准。即便允许，也建议每台设备使用该系统上维护良好的客户端，并在淘汰旧设备时删除其中的订阅配置，降低泄露风险。</p></details><details><summary>使用青云梯时有哪些必须遵守的边界？</summary><p>仅用于合法的信息访问、学习、协作与工作效率。请遵守所在地法律和目标网站条款，妥善保管订阅，不在公用或不信任的设备上长期保存配置。连接异常时先排查本地网络与客户端权限。套餐、客户端入口如有更新，以本页对应模块的最新展示为准。</p></details></div></div></div></main><footer><div class=\"wrap\"><p>青云梯官网页面用于介绍机场订阅、网络加速用途与客户端选择路径。套餐与客户端模块由系统注入，正文不修改其中数值，也不提供额外下载地址。</p><p><a href=\"#intro\">返回简介</a> · <a href=\"#clients\">客户端</a> · <a href=\"#plans\">套餐</a> · <a href=\"#faq\">常见问题</a></p></div></footer>",
+          "hash": "a3c3877e3c5fdcbb7f1b647dedf519c2f812ae6921ec8cfd81942dff20182ba3",
+          "seo": {
+            "title": "青云梯官网：机场订阅、VPN梯子网络加速与客户端下载",
+            "keywords": "青云梯,青云梯官网,青云梯机场,青云梯VPN,机场订阅,梯子,网络加速,加速器,客户端下载,客户端选择",
+            "description": "青云梯提供机场订阅与VPN网络加速说明，帮助用户按场景完成操作，并依据系统选择合适的客户端进行下载与导入配置。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "zzyblog.cn",
+    "host": "zh.zzyblog.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "584dc3adadea3cba8b2f33089c16c0f4078c9a07a81b658f78b1a538d16a2e8f",
+    "sitemap.xml": "91105dce14ecb6f2953867a242ce51bc50a4f14bd29669c6e51c744abdc621b1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "29ac92b51dcad0e8db48c5f75ee27ace9d4f0dd0fec1f57fec216a8b28f9f460",
+    "robots.txt": "015b13cafcdc8ed695c4f8ac35c6949cea5ca43a707f2f935b232d4efc865867",
+    "48e0a9268f747e231fcff54102c60fc3.txt": "2a782271a423c56da58462aaadc6b95d79623ec604ef654c60bfccda98161b13"
+  },
+  "revision": "0add0a3ec0f4cd803da4cd5c0f1f94239d3b687e6ff80deedc22d4b3ed78cafe"
+}

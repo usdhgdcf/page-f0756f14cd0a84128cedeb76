@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zh.zzyblog.cn/sitemap.xml
